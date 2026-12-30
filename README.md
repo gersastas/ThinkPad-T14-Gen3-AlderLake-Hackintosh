@@ -6,6 +6,14 @@ A hardware compatibility and OpenCore configuration research project for macOS T
 
 [Русская версия](README_RU.md) · [Installation](docs/INSTALLATION.md) · [Graphics](docs/GRAPHICS.md) · [Component inventory](docs/COMPONENTS.md) · [Benchmarks](benchmarks/README.md) · [Known issues](docs/TROUBLESHOOTING.md)
 
+## Screenshots
+
+![macOS Tahoe desktop on ThinkPad T14 Gen 3](screenshots/01-desktop.png)
+
+[About this Mac](screenshots/02-about-this-mac.png) · [Iris Xe / Metal 2 and displays](screenshots/03-graphics-and-displays.png) · [Bluetooth](screenshots/04-bluetooth.png) · [Wi-Fi](screenshots/05-wifi.png) · [Geekbench CPU](screenshots/06-geekbench-cpu.png)
+
+See the [full screenshot gallery](screenshots/README.md) for captions and test limitations. Personal identifiers have been masked.
+
 ## Hardware
 
 | Component | Tested machine |

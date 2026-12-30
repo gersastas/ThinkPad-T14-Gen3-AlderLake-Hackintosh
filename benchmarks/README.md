@@ -23,3 +23,13 @@ Similar zero-score symptoms have been reported by other WhateverXe users: https:
 ## CPU
 
 Several different topology experiments produced varying scores; record separate reproducible results (configuration, power source, versions, temp/clock if available) before choosing a baseline.
+
+### Recorded CPU run — 2026-12-30
+
+| Geekbench | OS | Reported topology | Single-Core | Multi-Core |
+|---|---|---|---:|---:|
+| 7.1.2 (macOS AVX2) | 26.7.4 (25G429) | 4 cores / 16 threads | 1268 | 4122 |
+
+[Original run screenshot (metadata removed)](../screenshots/06-geekbench-cpu.png).
+
+The reported topology differs from the i7-1260P's hardware topology (12 physical cores, 16 threads). This is one recorded run, not a validated performance baseline; power source, temperatures, and clock speeds during the run are not established.

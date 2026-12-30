@@ -4,6 +4,14 @@
 
 **Состояние:** экспериментальная конфигурация, проверенная владельцем на одном ноутбуке. Дата фиксации: 30 декабря 2026 года. macOS Tahoe 26.7.4 (25G429), SMBIOS MacBookPro16,2.
 
+## Скриншоты
+
+![Рабочий стол macOS Tahoe на ThinkPad T14 Gen 3](screenshots/01-desktop.png)
+
+[Об этом Mac](screenshots/02-about-this-mac.png) · [Iris Xe / Metal 2 и дисплеи](screenshots/03-graphics-and-displays.png) · [Bluetooth](screenshots/04-bluetooth.png) · [Wi-Fi](screenshots/05-wifi.png) · [Geekbench CPU](screenshots/06-geekbench-cpu.png)
+
+[Полная галерея с пояснениями](screenshots/README.md). Персональные идентификаторы скрыты.
+
 ## Работает
 - OpenCore с OpenCanopy.
 - Iris Xe, Metal 2, отображаемые 1536 МБ VRAM.

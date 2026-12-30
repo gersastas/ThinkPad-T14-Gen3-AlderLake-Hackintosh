@@ -2,7 +2,7 @@
 
 A hardware compatibility and OpenCore configuration research project for macOS Tahoe on a Lenovo ThinkPad T14 Gen 3 (Intel).
 
-**Status: experimental / tested on one machine.** Recorded on 2026-12-30. The original EFI booted successfully according to the maintainer; this repository contains a sanitized configuration template and documentation, not a ready-to-boot binary distribution. Do not use the template unchanged.
+**Status: experimental / tested on one machine.** Recorded on 2026-12-30. The maintainer reports a successful boot from a spare USB using the corrected OpenCore 1.0.8 configuration with their own SMBIOS restored; this repository contains a sanitized configuration template and documentation, not a ready-to-boot binary distribution. Do not use the template unchanged.
 
 [Русская версия](README_RU.md) · [Installation](docs/INSTALLATION.md) · [Graphics](docs/GRAPHICS.md) · [Component inventory](docs/COMPONENTS.md) · [Benchmarks](benchmarks/README.md) · [Known issues](docs/TROUBLESHOOTING.md)
 
@@ -32,7 +32,7 @@ See the [full screenshot gallery](screenshots/README.md) for captions and test l
 
 | Feature | Status on this specific machine |
 |---|---|
-| Boot / OpenCanopy | Working |
+| Boot / OpenCanopy | Working; corrected profile boot-tested from spare USB |
 | Intel Iris Xe / Metal 2 (1536 MB reported) | Working, with compute correctness limitations |
 | Internal eDP, brightness, HDMI, USB-C DisplayPort, two displays | Working, including cold boot without external display in the latest reported test |
 | Wi-Fi via ForbiddenItlwm, Bluetooth and AirDrop | Working, maintainer-reported |
@@ -57,4 +57,4 @@ This is an integration and testing project, not a claim of authorship of upstrea
 
 ## Reproducing the setup
 
-Use the [installation notes](docs/INSTALLATION.md). The supplied config template deliberately has no usable personal SMBIOS identity. The maintainer confirmed OpenCore 1.0.8; its release/debug variant remains unverified. See [runtime verification](docs/RUNTIME.md) for the loaded driver versions and comparison with the EFI snapshot.
+Use the [installation notes](docs/INSTALLATION.md). The supplied config template deliberately has no usable personal SMBIOS identity. The maintainer confirmed OpenCore 1.0.8; its release/debug variant remains unverified. The corrected public template passed the matching ocvalidate 1.0.8 check with no issues on the maintainer’s machine. See [release notes](docs/RELEASE-v0.1.0-alpha.md) and [runtime verification](docs/RUNTIME.md).

@@ -1,4 +1,4 @@
-# v0.1.0-alpha — Tahoe documentation snapshot
+# v0.1.0-alpha — Tahoe — validated configuration template
 
 First experimental documentation and configuration-template release for the Lenovo ThinkPad T14 Gen 3 Intel (i7-1260P, Iris Xe 8086:46A6, 48 GB RAM, Intel AX211).
 
@@ -8,6 +8,13 @@ First experimental documentation and configuration-template release for the Leno
 - 26 executable EFI kext entries matched the installed system's bundle versions and Mach-O UUIDs.
 - WhateverXe 0.9.0, AMFIAnchor 0.1.2, AppleIntelTGLCompat 0.8.1.
 - ForbiddenItlwm 0.8.0, IntelBluetoothFirmware/IntelBTPatcher 2.5.3, BlueToolFixup 2.7.6, SimpleHDA 1.0.3.
+
+## Final boot validation (2026-12-30)
+
+- Fixed OpenCanopy LoadEarly: true to false, and UEFI Output InitialMode: empty to Auto.
+- The maintainer ran ocvalidate 1.0.8 on the sanitized configuration and reported `No issues found.`
+- The maintainer restored their own SMBIOS in a separate test copy, reported successful boot from a spare USB, and confirmed the previously working hardware features after the test.
+- The original working EFI was retained unchanged. This is not a fresh-install test or a claim of complete hardware support.
 
 ## Observed working on the maintainer's laptop
 
@@ -26,6 +33,6 @@ First experimental documentation and configuration-template release for the Leno
 
 ## Distribution
 
-This is a documentation snapshot and sanitized config template, not a boot-ready EFI. No third-party compiled EFI, kext, AML or proprietary graphics package is supplied. Obtain dependencies from their original sources, generate unique SMBIOS data locally, and validate and test on a spare USB. Keep a known-good EFI and data backup.
+This is a documentation and validated sanitized config-template release, not a boot-ready EFI. No third-party compiled EFI, kext, AML or proprietary graphics package is supplied. Obtain dependencies from their original sources, generate unique SMBIOS data locally, and validate and test on a spare USB. Keep a known-good EFI and data backup.
 
 See the repository's installation notes, runtime inventory, screenshots, benchmarks and third-party notices.

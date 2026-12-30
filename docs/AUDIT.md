@@ -24,3 +24,9 @@ Source archive SHA-256: 0ce1a66b294aa9205a6f3c7d3ddd69ae68181b5800680cf6865a2597
 | EFI/OC/Drivers/OpenHfsPlus.efi | ebc5d139ecfae078dcd618e72e7b2e229de5d60cca3d5edfef995e2f43b7ed31 |
 | EFI/OC/Drivers/OpenRuntime.efi | c67be56660047237360df5eb7f080a2b13129d68e829bee9ad0230e45d516be8 |
 | EFI/OC/Drivers/OpenCanopy.efi | a92af4a7f6bbafb30abe0605a02d8746cafd7aa3006cf5fbc0b0ee9e795da879 |
+
+## Follow-up — 2026-12-30
+
+- The maintainer ran the OpenCore 1.0.8 validator on the public template, initially receiving two UEFI errors. OpenCanopy LoadEarly was changed to false and Output InitialMode was set to Auto. A repeat validation reported no issues.
+- The maintainer reported a successful boot from a spare USB with their personal SMBIOS restored and confirmed operation of the previously working features. No fresh install was performed.
+- The public template retains empty identifier strings and a six-byte zero ROM. The original private EFI is not distributed. The exact OpenCore release/debug build and rights to redistribute all third-party binaries remain unverified.

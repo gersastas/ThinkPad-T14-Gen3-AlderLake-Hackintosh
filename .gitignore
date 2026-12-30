@@ -1,0 +1,15 @@
+# Never commit private or ready-to-boot configurations until audited
+**/config.plist
+**/oldConfig.plist
+**/config-ctr.plist
+**/config-gop-alt.plist
+*.zip
+*.pkg
+*.dmg
+*.efi
+*.aml
+*.kext/
+__MACOSX/
+._*
+.DS_Store
+*.log

@@ -57,4 +57,4 @@ This is an integration and testing project, not a claim of authorship of upstrea
 
 ## Reproducing the setup
 
-Use the [installation notes](docs/INSTALLATION.md). The supplied config template deliberately has no usable personal SMBIOS identity. The exact OpenCore version must be confirmed against the maintainer's local installation before building a matching driver set.
+Use the [installation notes](docs/INSTALLATION.md). The supplied config template deliberately has no usable personal SMBIOS identity. The maintainer confirmed OpenCore 1.0.8; its release/debug variant remains unverified. See [runtime verification](docs/RUNTIME.md) for the loaded driver versions and comparison with the EFI snapshot.

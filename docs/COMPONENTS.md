@@ -1,6 +1,6 @@
 # Component inventory
 
-Read directly from the maintainer's uploaded EFI on 2026-12-30. These are bundle metadata versions, not verified download tag or cryptographic provenance. The OpenCore build string could not be reliably extracted from the binary; the exact version and release/debug variant must be checked locally. 31 Kernel/Add entries, 29 enabled, including plugin entries.
+Read directly from the maintainer's uploaded EFI on 2026-12-30. These are bundle metadata versions, not verified download tag or cryptographic provenance. The maintainer subsequently reported OpenCore 1.0.8; the RELEASE/DEBUG variant and binary provenance are not confirmed. See [runtime verification](RUNTIME.md) for the matching loaded kexts. 31 Kernel/Add entries, 29 enabled, including plugin entries.
 
 | Bundle | Version (Info.plist) | Enabled | Darwin min | Darwin max |
 |---|---|---|---|---|
